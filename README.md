@@ -1,16 +1,27 @@
-## Hi there 👋
+## Introduction
 
-<!--
-**JerryMij/JerryMij** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ${\color{#90E0EF}Hey \space Jerry, \space I'm \space Guys}$
+<img src="https://media1.tenor.com/m/3YxANH7Z9-QAAAAd/yakuza-0-legend-remix.gif" alt="brah" border="0" style="width: 100%; height; auto;">
 
-Here are some ideas to get you started:
+## Your Asked Questions
+ 
+<div> 
+    <b> You: Who are you? </b> <br>
+    Jerry: Hey Jerry, I'm Guys <br>
+    You: Hey Guys <br>
+    <br>
+    <b> You: What you study? </b> <br>
+    Jerry: Comp Sci. & Media Prod. <br>
+    <br>
+    <b> You: What is Comp Sci. and Media Prod? </b> <br>
+    Jerry: If you're late for class, Comp means calculator <br>
+    <br>
+    <b> You: Why? </b> <br>
+    Jerry: bc I'm a fat fucking chud <br>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 
+
+## Connect with me
+<img src="https://media.tenor.com/R9UBhmX_48UAAAAM/son-im-crine.gif" alt="brah" border="0" style="width: 30%; height; 20%;">
+ 
