@@ -1,7 +1,7 @@
 ## Introduction
 
 ### ${\color{#90E0EF}Hey \space Jerry, \space I'm \space Guys}$
-<img src="https://media1.tenor.com/m/3YxANH7Z9-QAAAAd/yakuza-0-legend-remix.gif" alt="brah" border="0" style="width: 100%; height; auto;">
+<img src="985d323fda5cd17fcc29fdc0e66fa780.gif" alt="brah" border="0" style="width: 100%; height; auto;">
 
 ## Your Asked Questions
  
