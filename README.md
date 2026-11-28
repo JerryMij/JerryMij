@@ -20,8 +20,6 @@
     Jerry: bc I'm a fat fucking chud <br>
 </div>
 
-## 
-
 ## Connect with me
 <img src="https://media.tenor.com/R9UBhmX_48UAAAAM/son-im-crine.gif" alt="brah" border="0" style="width: 30%; height; 20%;">
  
