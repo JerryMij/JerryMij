@@ -1,25 +1,21 @@
-## Introduction
+<img src="image1.jpeg" height="350" style="width: 20%; height; auto;" align="left">  
+<img src="image3.jpeg" height="350" style="width: 20%; height; auto;" align="right">   
+<img src="image2.jpeg" height="350" style="width: 20%; height; auto;" align="right">  
 
-### ${\color{#90E0EF}Hey \space Jerry, \space I'm \space Guys}$
-<img src="985d323fda5cd17fcc29fdc0e66fa780.gif" alt="brah" border="0" style="width: 100%; height; auto;">
+<div align=center>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=username.ARG3NTI&left_text=sweethearts&left_color=%2302010&right_color=%233D0b0D" alt="brah"/>
 
-## Your Asked Questions
- 
-<div> 
-    <b> You: Who are you? </b> <br>
-    Jerry: Hey Jerry, I'm Guys <br>
-    You: Hey Guys <br>
-    <br>
-    <b> You: What you study? </b> <br>
-    Jerry: Comp Sci. & Media Prod. <br>
-    <br>
-    <b> You: What is Comp Sci. and Media Prod? </b> <br>
-    Jerry: If you're late for class, Comp means calculator <br>
-    <br>
-    <b> You: Why? </b> <br>
-    Jerry: bc I'm a fat fucking chud <br>
+  DAZ + ANY PRNS <br>
+  19 || c+h enc || w2i <br>
+  vienfei geek <br>
+
+  $\color{#9B0000}{\textup{I block/hide freely}}$
+
+  ft student + employed <br>
+  always on roblox or gooning
+  
+  <img src="https://i.ibb.co/274mJkgP/s.png" alt="brah" border="0" style="width: 5%; height; auto;" align="center">
 </div>
 
-## Connect with me
-<img src="https://media.tenor.com/R9UBhmX_48UAAAAM/son-im-crine.gif" alt="brah" border="0" style="width: 30%; height; 20%;">
- 
+<img src="https://i.ibb.co/ccvwDtFm/d.png" alt="brah" border="0" style="width: 100%; height; auto;">
+  
