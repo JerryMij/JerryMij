@@ -1,6 +1,6 @@
-<img src="image1.jpeg" height="350" width="225" align="left">  
-<img src="image3.jpeg" height="350" width="250" align="right">   
-<img src="image2.jpeg" height="350" width="250" align="right">  
+<img src="image1.jpeg" height="350" width="200" align="left">  
+<img src="image3.jpeg" height="350" width="220" align="right">   
+<img src="image2.jpeg" height="350" width="220" align="right">  
 <div align=center>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=username.ARG3NTI&left_text=sweethearts&left_color=%2302010&right_color=%233D0b0D" alt="brah"/>
 
