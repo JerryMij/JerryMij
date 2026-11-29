@@ -1,20 +1,25 @@
-<img src="image1.jpeg" height="350" width="200" align="left">  
-<img src="image3.jpeg" height="350" width="220" align="right"><img src="image2.jpeg" height="350" width="220" align="right">  
+## Introduction
 
-<div align=center>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=username.ARG3NTI&left_text=sweethearts&left_color=%2302010&right_color=%233D0b0D" alt="brah"/>
+### ${\color{#90E0EF}Hey \space Jerry, \space I'm \space Guys}$
+<img src="https://media1.tenor.com/m/3YxANH7Z9-QAAAAd/yakuza-0-legend-remix.gif" alt="brah" border="0" style="width: 100%; height; auto;">
 
-  DAZ + ANY PRNS <br>
-  19 || c+h enc || w2i <br>
-  vienfei geek <br>
-
-  $\color{#9B0000}{\textup{I block/hide freely}}$
-
-  ft student + employed <br>
-  always on roblox or gooning
-  
-  <img src="https://i.ibb.co/274mJkgP/s.png" alt="brah" border="0" style="width: 5%; height; auto;" align="center">
+## Your Asked Questions
+ 
+<div> 
+    <b> You: Who are you? </b> <br>
+    Jerry: Hey Jerry, I'm Guys <br>
+    You: Hey Guys <br>
+    <br>
+    <b> You: What you study? </b> <br>
+    Jerry: Comp Sci. & Media Prod. <br>
+    <br>
+    <b> You: What is Comp Sci. and Media Prod? </b> <br>
+    Jerry: If you're late for class, Comp means calculator <br>
+    <br>
+    <b> You: Why? </b> <br>
+    Jerry: bc I'm a fat fucking chud <br>
 </div>
 
-<img src="https://i.ibb.co/ccvwDtFm/d.png" alt="brah" border="0" style="width: 100%; height; auto;">
-  
+## Connect with me
+<img src="https://media.tenor.com/R9UBhmX_48UAAAAM/son-im-crine.gif" alt="brah" border="0" style="width: 30%; height; 20%;">
+ 
